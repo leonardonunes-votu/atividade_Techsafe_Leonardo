@@ -17,41 +17,45 @@
             <li><a href="formulario.html">Formulário Cliente</a></li>
             <li><a href="#">Novidades</a></li>
             <li><a href="contato.html">Contato</a></li>
+            <li><a href="servico.html">Serviços</a></li>
         </ul>
     </nav>
+    <br>
 
-    <h2>Formulário Empresa</h2>
         <fieldset class="formulario">
-            <form>
-                <label>Nome da empresa solicitante:</label>
-                <input type="text" id="nome" name="nome" required><br><br>
+            <h2>Soliciação de Serviço</h2>
+                <form>
+                    <label>Nome da empresa solicitante:</label>
+                    <input type="text" id="nome" name="nome" required><br><br>
 
-                <label>Nome do responsável:</label>
-                <input type="text" id="nome" name="nome" required><br><br>
+                    <label>Nome do responsável:</label>
+                    <input type="text" id="nome" name="nome" required><br><br>
 
-                <label>CNPJ:</label>
-                <input type="text" id="CNPJ" name="CNPJ" required><br><br>
+                    <label>CNPJ:</label>
+                    <input type="text" id="CNPJ" name="CNPJ" required><br><br>
 
-                <label>Email:</label>
-                <input type="email" id="email" name="email" required><br><br>
+                    <label>Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
 
-                <label>Telefone:</label>
-                <input type="tel" id="tel" name="tel" required><br><br>
+                    <label>Telefone:</label>
+                    <input type="tel" id="tel" name="tel" required><br><br>
 
-                <label>Assunto:</label>
-                <select id="assunto" name="assunto" required>
-                    <option value="">-----------------</option>
-                    <option value="opcao1">Opção 1</option>
-                    <option value="opcao2">Opção 2</option>
-                    <option value="opcao3">Opção 3</option>
-                </select><br><br>
+                    <label>Tipo de Serviço:</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="">-----------------------------------------</option>
+                        <option value="SI">Segurança da Informação</option>
+                        <option value="CS">Consultoria em Sistemas</option>
+                        <option value="GT">Gestão de Ambientes Tecnológicos</option>
+                        <option value="ST">Suporte Técnico</option>
+                        <option value="MC">Manutenção de Computadores</option>
+                    </select><br><br>
 
-                <label>Mensagem:</label><br>
-                <textarea id="mensagem" name="mensagem" rows="4" cols="50" class="text" required></textarea><br><br>
+                    <label>Mensagem:</label><br>
+                    <textarea id="mensagem" name="mensagem" rows="4" cols="50" class="text" required></textarea><br><br>
 
-                <input type="submit" value="Enviar">
-            </form>
+                    <input type="submit" value="Enviar">
+                </form>
         </fieldset>
 </body>
-<footer><p>&copy; 2026 New Meta, Todos os direito reservados.</p></footer>
+<footer class="footer"><p>&copy; 2026 New Meta, Todos os direito reservados.</p></footer>
 </html>

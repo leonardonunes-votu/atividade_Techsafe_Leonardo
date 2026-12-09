@@ -39,8 +39,10 @@ li a:hover{
     border-radius: 7px;
     background-color: #333;
     color: snow;
+    width: 25%;
+    transform: translateX(666px);
 }
-h1, h2, h3{
+h1, h2, h3, h4{
     font-family: sans-serif;
 }
 a, label , p{
@@ -48,4 +50,63 @@ a, label , p{
 }
 .text{
     resize: none;
+}
+.texto{
+    line-height: 2;
+}
+legend{
+    font-family: sans-serif;
+    font-size: 20px;
+    color: black;
+    background-color: #ffffff;
+    border: 1px solid #757575;
+    border-radius: 5px;
+}
+.blTexto{
+    background-color: #333;
+    border: 1px solid #ffffff;
+    border-radius: 7px;
+}
+.contato{
+    background-color: #333;
+    border: 1px solid #ffffff;
+    border-radius: 7px;
+    width: 50%;
+}
+.linkcont{
+    background-color: snow;
+    border: 1px solid #757575;
+    border-radius: 3px;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+.container .card{
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+.card{
+    background-color: #ffffff;
+    color: #333;
+    border: 1px solid #333;
+    border-radius: 10px;
+    width: 250px;
+    padding: 10px;
+    transition: 0.2s;
+}
+.card img{
+    width: 100%;
+    height: auto;
+}
+.card:hover{
+    transform: translateY(5px);
+}
+.footer{
+    width: 20%;
+    transform: translateX(666px);
 }
