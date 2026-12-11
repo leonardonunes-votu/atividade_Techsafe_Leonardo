@@ -40,7 +40,7 @@ li a:hover{
     background-color: #333;
     color: snow;
     width: 25%;
-    transform: translateX(666px);
+    margin: auto;
 }
 h1, h2, h3, h4{
     font-family: sans-serif;
@@ -108,5 +108,5 @@ legend{
 }
 .footer{
     width: 20%;
-    transform: translateX(666px);
+    margin: auto;
 }
